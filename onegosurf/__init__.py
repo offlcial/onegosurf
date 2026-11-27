@@ -1,0 +1,2 @@
+"""OneGoSurf Telegram bot."""
+
